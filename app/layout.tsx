@@ -1,6 +1,7 @@
 import { ViewTransition } from "react";
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import Header from "@/components/Header";
 import { person, siteUrl } from "@/lib/content";
 import "./globals.css";
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip" href="/#projects">Skip to projects</a>
         <Header />
         <ViewTransition>{children}</ViewTransition>
+        <SpeedInsights />
       </body>
     </html>
   );
